@@ -705,10 +705,10 @@
     "vscode:prepublish": "node esbuild.js --production"
   },
   "dependencies": {
-    "@aws-sdk/client-cloudwatch": "^3.1175.0",
-    "@aws-sdk/client-rds": "^3.1175.0",
-    "@aws-sdk/client-rds-data": "^3.600.0",
-    "@aws-sdk/credential-providers": "^3.600.0"
+    "@aws-sdk/client-cloudwatch": "^3.1179.0",
+    "@aws-sdk/client-rds": "^3.1179.0",
+    "@aws-sdk/client-rds-data": "^3.1179.0",
+    "@aws-sdk/credential-providers": "^3.1179.0"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",
